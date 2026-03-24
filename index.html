@@ -1,0 +1,2279 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joeken Küchen — Dein Küchenstudio in Düren seit 1924</title>
+    <meta name="description" content="Joeken Küchen in Düren-Mariaweiler: Traumküchen in vierter Generation. Persönliche Beratung, eigene Schreiner, 13 Ausstellungsküchen. Made in Germany.">
+    <meta property="og:title" content="Joeken Küchen — Traumküchen seit 1924">
+    <meta property="og:description" content="Küchenstudio in Düren: Vier Generationen Handwerk, persönliche Beratung, eigene Schreiner. Jetzt Beratungstermin sichern.">
+    <meta property="og:image" content="https://www.joeken-kuechen.de/wp-content/uploads/2023/12/Joeken_Logo_FOOTER.png">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/png" href="https://www.joeken-kuechen.de/wp-content/uploads/2023/12/Joeken_Logo_FOOTER.png">
+    <link rel="apple-touch-icon" href="https://www.joeken-kuechen.de/wp-content/uploads/2023/12/Joeken_Logo_FOOTER.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* === RESET & VARIABLES === */
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --primary: #A63028;
+            --primary-dark: #8B2720;
+            --primary-light: #C44840;
+            --secondary: #1E1E1E;
+            --accent: #C19A6B;
+            --accent-light: #D4B48E;
+            --bg: #FAF8F5;
+            --bg-warm: #F3EDE5;
+            --bg-dark: #1E1E1E;
+            --text: #2C2C2C;
+            --text-light: #6B6B6B;
+            --text-on-dark: #F0EBE3;
+            --white: #FFFFFF;
+            --border: rgba(0,0,0,0.08);
+            --shadow-sm: 0 2px 8px rgba(0,0,0,0.06);
+            --shadow-md: 0 8px 32px rgba(0,0,0,0.08);
+            --shadow-lg: 0 16px 48px rgba(0,0,0,0.12);
+            --radius: 4px;
+            --radius-lg: 8px;
+            --transition: 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            --font-heading: 'Cormorant Garamond', Georgia, serif;
+            --font-body: 'Source Sans 3', 'Segoe UI', sans-serif;
+        }
+
+        /* === HEADLINE SAFETY === */
+        h1, h2, h3, h4, h5, h6,
+        .hero-title, .section-title, .headline,
+        [class*="title"], [class*="heading"] {
+            word-spacing: normal !important;
+            white-space: normal;
+            overflow-wrap: break-word;
+            text-rendering: optimizeLegibility;
+        }
+        h1 span, h2 span, h3 span,
+        .hero-title span, .section-title span {
+            display: inline;
+            word-spacing: normal;
+        }
+        .word-reveal span {
+            display: inline-block;
+            margin-right: 0.25em;
+        }
+        .word-reveal span:last-child {
+            margin-right: 0;
+        }
+
+        /* === BASE === */
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+            -webkit-text-size-adjust: 100%;
+        }
+        body {
+            font-family: var(--font-body);
+            color: var(--text);
+            background: var(--bg);
+            line-height: 1.7;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .section-padding {
+            padding: 100px 0;
+        }
+
+        /* === TYPOGRAPHY === */
+        h1 {
+            font-family: var(--font-heading);
+            font-size: clamp(2.4rem, 5vw, 4rem);
+            font-weight: 600;
+            line-height: 1.15;
+            letter-spacing: -0.01em;
+            color: var(--secondary);
+        }
+        h2 {
+            font-family: var(--font-heading);
+            font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+            font-weight: 600;
+            line-height: 1.2;
+            letter-spacing: -0.01em;
+        }
+        h3 {
+            font-family: var(--font-heading);
+            font-size: clamp(1.3rem, 2vw, 1.7rem);
+            font-weight: 600;
+            line-height: 1.3;
+        }
+        .eyebrow {
+            font-family: var(--font-body);
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--primary);
+            margin-bottom: 16px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .eyebrow::before {
+            content: '';
+            width: 32px;
+            height: 2px;
+            background: var(--primary);
+        }
+        .subline {
+            font-size: 1.15rem;
+            color: var(--text-light);
+            line-height: 1.7;
+            max-width: 560px;
+        }
+
+        /* === BUTTONS === */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 16px 32px;
+            font-family: var(--font-body);
+            font-size: 0.95rem;
+            font-weight: 600;
+            border: none;
+            border-radius: var(--radius);
+            cursor: pointer;
+            transition: var(--transition);
+            text-decoration: none;
+        }
+        .btn-primary {
+            background: var(--primary);
+            color: var(--white);
+        }
+        .btn-primary:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(166, 48, 40, 0.3);
+        }
+        .btn-outline {
+            background: transparent;
+            color: var(--secondary);
+            border: 2px solid var(--secondary);
+        }
+        .btn-outline:hover {
+            background: var(--secondary);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+        .btn-ghost {
+            background: transparent;
+            color: var(--primary);
+            padding: 8px 0;
+            border-bottom: 2px solid var(--primary);
+            border-radius: 0;
+        }
+        .btn-ghost:hover {
+            color: var(--primary-dark);
+            border-color: var(--primary-dark);
+        }
+
+        /* === HEADER === */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(250, 248, 245, 0.92);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--border);
+            transition: var(--transition);
+        }
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 12px 24px;
+        }
+        .header-logo img {
+            height: 44px;
+            width: auto;
+            object-fit: contain;
+        }
+        .header-nav {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+        }
+        .header-nav a {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--text);
+            transition: var(--transition);
+            position: relative;
+        }
+        .header-nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: var(--transition);
+        }
+        .header-nav a:hover::after {
+            width: 100%;
+        }
+        .header-cta {
+            padding: 10px 24px;
+            font-size: 0.85rem;
+        }
+        .mobile-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 8px;
+        }
+        .mobile-toggle span {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background: var(--secondary);
+            margin: 6px 0;
+            transition: var(--transition);
+        }
+
+        /* === HERO === */
+        .hero {
+            padding-top: 80px;
+            min-height: 100vh;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            background: var(--bg);
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 55%;
+            height: 100%;
+            background: var(--bg-warm);
+            z-index: 0;
+        }
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 80px 60px 80px 0;
+            max-width: 600px;
+            margin-left: auto;
+            position: relative;
+            z-index: 2;
+        }
+        .hero-title {
+            margin-bottom: 24px;
+        }
+        .hero-title .accent {
+            color: var(--primary);
+            font-style: italic;
+        }
+        .hero-sub {
+            font-size: 1.15rem;
+            color: var(--text-light);
+            line-height: 1.8;
+            margin-bottom: 40px;
+            max-width: 480px;
+        }
+        .hero-ctas {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            margin-bottom: 48px;
+        }
+        .hero-trust {
+            display: flex;
+            gap: 32px;
+            flex-wrap: wrap;
+        }
+        .trust-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.85rem;
+            color: var(--text-light);
+        }
+        .trust-item i {
+            color: var(--primary);
+            width: 18px;
+            height: 18px;
+        }
+        .hero-visual {
+            position: relative;
+            z-index: 1;
+            display: flex;
+            align-items: center;
+            padding: 80px 0 80px 40px;
+        }
+        .hero-image-stack {
+            position: relative;
+            width: 100%;
+            height: 520px;
+        }
+        .hero-image-stack img {
+            position: absolute;
+            border-radius: var(--radius-lg);
+            object-fit: cover;
+            box-shadow: var(--shadow-lg);
+            transition: var(--transition);
+        }
+        .hero-img-main {
+            width: 85%;
+            height: 400px;
+            top: 0;
+            right: 0;
+        }
+        .hero-img-secondary {
+            width: 55%;
+            height: 260px;
+            bottom: 0;
+            left: 0;
+            z-index: 2;
+            border: 4px solid var(--bg);
+        }
+        .hero-badge {
+            position: absolute;
+            top: 20px;
+            left: -20px;
+            width: 100px;
+            height: 100px;
+            background: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            z-index: 5;
+            box-shadow: var(--shadow-md);
+        }
+        .hero-badge .badge-number {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            font-weight: 700;
+            line-height: 1;
+        }
+        .hero-badge .badge-text {
+            font-size: 0.6rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        /* === TRUST BAR === */
+        .trust-bar {
+            background: var(--secondary);
+            padding: 32px 0;
+            overflow: hidden;
+        }
+        .trust-bar-inner {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 48px;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .trust-bar-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--text-on-dark);
+            font-size: 0.9rem;
+            font-weight: 500;
+            white-space: nowrap;
+        }
+        .trust-bar-item i {
+            color: var(--accent);
+            flex-shrink: 0;
+        }
+        .trust-bar-divider {
+            width: 1px;
+            height: 24px;
+            background: rgba(255,255,255,0.15);
+        }
+
+        /* === PROBLEM / IDENTIFICATION === */
+        .problem-section {
+            background: var(--white);
+            position: relative;
+        }
+        .problem-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+        .problem-visual {
+            position: relative;
+        }
+        .problem-visual img {
+            border-radius: var(--radius-lg);
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+        }
+        .problem-visual::after {
+            content: '';
+            position: absolute;
+            top: 24px;
+            left: 24px;
+            right: -24px;
+            bottom: -24px;
+            border: 2px solid var(--accent);
+            border-radius: var(--radius-lg);
+            z-index: -1;
+        }
+        .problem-content h2 {
+            margin-bottom: 24px;
+        }
+        .problem-list {
+            list-style: none;
+            margin: 32px 0;
+        }
+        .problem-list li {
+            padding: 16px 0;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            gap: 16px;
+            align-items: flex-start;
+            font-size: 1.05rem;
+            color: var(--text);
+        }
+        .problem-list li i {
+            color: var(--primary);
+            flex-shrink: 0;
+            margin-top: 4px;
+        }
+
+        /* === SIGNATURE FEATURE: KÜCHEN-QUIZ === */
+        .quiz-section {
+            background: var(--bg-warm);
+            position: relative;
+            overflow: hidden;
+        }
+        .quiz-section::before {
+            content: '';
+            position: absolute;
+            top: -100px;
+            right: -100px;
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            border: 60px solid rgba(166, 48, 40, 0.04);
+        }
+        .quiz-header {
+            text-align: center;
+            max-width: 640px;
+            margin: 0 auto 48px;
+        }
+        .quiz-header h2 {
+            margin-bottom: 16px;
+        }
+        .quiz-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            padding: 48px;
+            box-shadow: var(--shadow-md);
+            position: relative;
+            z-index: 1;
+        }
+        .quiz-progress {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 40px;
+        }
+        .quiz-progress-step {
+            flex: 1;
+            height: 4px;
+            background: var(--border);
+            border-radius: 2px;
+            transition: var(--transition);
+        }
+        .quiz-progress-step.active {
+            background: var(--primary);
+        }
+        .quiz-progress-step.completed {
+            background: var(--accent);
+        }
+        .quiz-question {
+            display: none;
+        }
+        .quiz-question.active {
+            display: block;
+        }
+        .quiz-question h3 {
+            margin-bottom: 8px;
+            font-size: 1.5rem;
+        }
+        .quiz-question .quiz-sub {
+            color: var(--text-light);
+            margin-bottom: 32px;
+        }
+        .quiz-options {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+        .quiz-option {
+            border: 2px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 24px;
+            cursor: pointer;
+            transition: var(--transition);
+            text-align: center;
+        }
+        .quiz-option:hover {
+            border-color: var(--accent);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-sm);
+        }
+        .quiz-option.selected {
+            border-color: var(--primary);
+            background: rgba(166, 48, 40, 0.04);
+        }
+        .quiz-option-icon {
+            font-size: 2rem;
+            margin-bottom: 12px;
+        }
+        .quiz-option-title {
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+        .quiz-option-desc {
+            font-size: 0.85rem;
+            color: var(--text-light);
+        }
+        .quiz-nav {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 32px;
+        }
+        .quiz-result {
+            display: none;
+            text-align: center;
+        }
+        .quiz-result.active {
+            display: block;
+        }
+        .quiz-result-icon {
+            font-size: 3rem;
+            margin-bottom: 16px;
+        }
+        .quiz-result h3 {
+            font-size: 1.8rem;
+            margin-bottom: 12px;
+        }
+        .quiz-result p {
+            color: var(--text-light);
+            margin-bottom: 32px;
+            max-width: 480px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* === LEISTUNGEN / PROZESS === */
+        .process-section {
+            background: var(--white);
+        }
+        .process-header {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto 64px;
+        }
+        .process-header h2 {
+            margin-bottom: 16px;
+        }
+        .process-timeline {
+            position: relative;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0;
+        }
+        .process-timeline::before {
+            content: '';
+            position: absolute;
+            top: 40px;
+            left: 12.5%;
+            right: 12.5%;
+            height: 2px;
+            background: var(--border);
+        }
+        .process-step {
+            text-align: center;
+            padding: 0 20px;
+            position: relative;
+        }
+        .process-step-number {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: var(--bg);
+            border: 2px solid var(--primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 24px;
+            position: relative;
+            z-index: 2;
+            transition: var(--transition);
+        }
+        .process-step:hover .process-step-number {
+            background: var(--primary);
+            color: var(--white);
+            transform: scale(1.1);
+        }
+        .process-step:hover .process-step-number i {
+            color: var(--white);
+        }
+        .process-step-number i {
+            color: var(--primary);
+            transition: var(--transition);
+        }
+        .process-step h3 {
+            margin-bottom: 8px;
+            font-size: 1.15rem;
+        }
+        .process-step p {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        /* === GENERATIONEN STORY === */
+        .story-section {
+            background: var(--bg-dark);
+            color: var(--text-on-dark);
+            position: relative;
+            overflow: hidden;
+        }
+        .story-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 20% 50%, rgba(166, 48, 40, 0.08) 0%, transparent 50%);
+            pointer-events: none;
+        }
+        .story-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+        .story-content .eyebrow {
+            color: var(--accent);
+        }
+        .story-content .eyebrow::before {
+            background: var(--accent);
+        }
+        .story-content h2 {
+            color: var(--white);
+            margin-bottom: 24px;
+        }
+        .story-content p {
+            color: rgba(240, 235, 227, 0.8);
+            margin-bottom: 20px;
+            font-size: 1.05rem;
+        }
+        .story-content .story-signature {
+            margin-top: 32px;
+            font-family: var(--font-heading);
+            font-size: 1.3rem;
+            font-style: italic;
+            color: var(--accent);
+        }
+        .generation-timeline {
+            position: relative;
+            padding-left: 40px;
+        }
+        .generation-timeline::before {
+            content: '';
+            position: absolute;
+            left: 15px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, var(--accent), var(--primary));
+        }
+        .gen-item {
+            position: relative;
+            padding: 0 0 40px 40px;
+        }
+        .gen-item:last-child {
+            padding-bottom: 0;
+        }
+        .gen-item::before {
+            content: '';
+            position: absolute;
+            left: -33px;
+            top: 6px;
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            background: var(--accent);
+            border: 3px solid var(--bg-dark);
+            z-index: 2;
+        }
+        .gen-item.current::before {
+            background: var(--primary);
+            width: 18px;
+            height: 18px;
+            left: -35px;
+            top: 4px;
+            box-shadow: 0 0 0 4px rgba(166, 48, 40, 0.3);
+        }
+        .gen-year {
+            font-family: var(--font-heading);
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--accent);
+            line-height: 1;
+            margin-bottom: 4px;
+        }
+        .gen-name {
+            font-weight: 600;
+            color: var(--white);
+            margin-bottom: 4px;
+        }
+        .gen-desc {
+            font-size: 0.9rem;
+            color: rgba(240, 235, 227, 0.6);
+            line-height: 1.5;
+        }
+
+        /* === AUSSTELLUNG === */
+        .gallery-section {
+            background: var(--bg);
+        }
+        .gallery-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            margin-bottom: 48px;
+        }
+        .gallery-header-text h2 {
+            margin-bottom: 8px;
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: auto auto;
+            gap: 16px;
+        }
+        .gallery-item {
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            position: relative;
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+        .gallery-item:first-child {
+            grid-row: 1 / 3;
+            min-height: 500px;
+        }
+        .gallery-item:not(:first-child) {
+            min-height: 240px;
+        }
+        .gallery-item-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 24px;
+            background: linear-gradient(transparent, rgba(0,0,0,0.6));
+            color: var(--white);
+            opacity: 0;
+            transition: var(--transition);
+        }
+        .gallery-item:hover .gallery-item-overlay {
+            opacity: 1;
+        }
+
+        /* === MARKEN === */
+        .brands-band {
+            background: var(--white);
+            padding: 48px 0;
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+        .brands-inner {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 60px;
+            flex-wrap: wrap;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .brand-name {
+            font-family: var(--font-heading);
+            font-size: 1.6rem;
+            font-weight: 600;
+            color: var(--text-light);
+            opacity: 0.5;
+            transition: var(--transition);
+        }
+        .brand-name:hover {
+            opacity: 1;
+            color: var(--text);
+        }
+
+        /* === TESTIMONIALS === */
+        .testimonial-section {
+            background: var(--bg-warm);
+        }
+        .testimonial-header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+        .testimonial-header h2 {
+            margin-bottom: 8px;
+        }
+        .testimonial-card {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+        }
+        .testimonial-quote-mark {
+            font-family: var(--font-heading);
+            font-size: 6rem;
+            color: var(--primary);
+            line-height: 1;
+            opacity: 0.2;
+            margin-bottom: -20px;
+        }
+        .testimonial-text {
+            font-family: var(--font-heading);
+            font-size: clamp(1.2rem, 2vw, 1.6rem);
+            font-style: italic;
+            line-height: 1.6;
+            color: var(--text);
+            margin-bottom: 24px;
+        }
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--text);
+        }
+        .testimonial-source {
+            font-size: 0.85rem;
+            color: var(--text-light);
+        }
+        .testimonial-stars {
+            display: flex;
+            justify-content: center;
+            gap: 4px;
+            margin-bottom: 24px;
+        }
+        .testimonial-stars i {
+            color: #F59E0B;
+            width: 20px;
+            height: 20px;
+        }
+        .testimonial-nav {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 32px;
+        }
+        .testimonial-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: var(--border);
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .testimonial-dot.active {
+            background: var(--primary);
+            transform: scale(1.3);
+        }
+
+        /* === COUNTER === */
+        .counter-section {
+            background: var(--primary);
+            padding: 60px 0;
+        }
+        .counter-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 32px;
+            text-align: center;
+            color: var(--white);
+        }
+        .counter-item .counter-number {
+            font-family: var(--font-heading);
+            font-size: clamp(2.5rem, 4vw, 3.5rem);
+            font-weight: 700;
+            line-height: 1;
+            margin-bottom: 4px;
+        }
+        .counter-item .counter-label {
+            font-size: 0.9rem;
+            opacity: 0.85;
+        }
+
+        /* === CONTACT === */
+        .contact-section {
+            background: var(--white);
+            position: relative;
+        }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+        }
+        .contact-info h2 {
+            margin-bottom: 16px;
+        }
+        .contact-info .subline {
+            margin-bottom: 40px;
+        }
+        .contact-details {
+            list-style: none;
+        }
+        .contact-details li {
+            display: flex;
+            gap: 16px;
+            padding: 16px 0;
+            border-bottom: 1px solid var(--border);
+            align-items: flex-start;
+        }
+        .contact-details li i {
+            color: var(--primary);
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+        .contact-details .detail-label {
+            font-size: 0.8rem;
+            color: var(--text-light);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        .contact-details .detail-value {
+            font-weight: 500;
+        }
+        .contact-details .detail-value a {
+            color: var(--primary);
+            transition: var(--transition);
+        }
+        .contact-details .detail-value a:hover {
+            color: var(--primary-dark);
+        }
+        .contact-form-wrap {
+            background: var(--bg);
+            border-radius: var(--radius-lg);
+            padding: 48px;
+        }
+        .contact-form-wrap h3 {
+            margin-bottom: 24px;
+            font-size: 1.4rem;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group label {
+            display: block;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 6px;
+            color: var(--text);
+        }
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 14px 16px;
+            font-size: 16px;
+            font-family: var(--font-body);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            background: var(--white);
+            color: var(--text);
+            transition: var(--transition);
+        }
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(166, 48, 40, 0.1);
+        }
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+        .form-submit {
+            width: 100%;
+            margin-top: 8px;
+        }
+        .form-success {
+            display: none;
+            text-align: center;
+            padding: 48px 24px;
+        }
+        .form-success.active {
+            display: block;
+        }
+        .form-success i {
+            color: #22C55E;
+            width: 56px;
+            height: 56px;
+            margin-bottom: 16px;
+        }
+        .form-success h3 {
+            margin-bottom: 8px;
+        }
+
+        /* === CTA BAND === */
+        .cta-band {
+            background: var(--bg-warm);
+            padding: 64px 0;
+            text-align: center;
+        }
+        .cta-band h2 {
+            margin-bottom: 16px;
+        }
+        .cta-band p {
+            color: var(--text-light);
+            margin-bottom: 32px;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .cta-band-actions {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        /* === FOOTER === */
+        .footer {
+            background: var(--bg-dark);
+            color: var(--text-on-dark);
+            padding: 64px 0 32px;
+        }
+        .footer-top {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1fr;
+            gap: 48px;
+            margin-bottom: 48px;
+        }
+        .footer-brand img {
+            height: 56px;
+            width: auto;
+            object-fit: contain;
+            opacity: 0.9;
+            margin-bottom: 16px;
+        }
+        .footer-brand p {
+            font-size: 0.9rem;
+            color: rgba(240, 235, 227, 0.6);
+            line-height: 1.7;
+        }
+        .footer-col h4 {
+            font-family: var(--font-body);
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--accent);
+            margin-bottom: 16px;
+        }
+        .footer-col ul {
+            list-style: none;
+        }
+        .footer-col li {
+            margin-bottom: 10px;
+        }
+        .footer-col a {
+            font-size: 0.9rem;
+            color: rgba(240, 235, 227, 0.6);
+            transition: var(--transition);
+        }
+        .footer-col a:hover {
+            color: var(--white);
+        }
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.08);
+            padding-top: 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.8rem;
+            color: rgba(240, 235, 227, 0.4);
+        }
+        .footer-legal {
+            display: flex;
+            gap: 24px;
+        }
+        .footer-legal a {
+            color: rgba(240, 235, 227, 0.4);
+            transition: var(--transition);
+        }
+        .footer-legal a:hover {
+            color: var(--white);
+        }
+
+        /* === LEGAL OVERLAYS === */
+        .legal-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.6);
+            z-index: 10000;
+            justify-content: center;
+            align-items: center;
+            padding: 24px;
+        }
+        .legal-overlay.active {
+            display: flex;
+        }
+        .legal-content {
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            max-width: 800px;
+            width: 100%;
+            max-height: 85vh;
+            overflow-y: auto;
+            padding: 48px;
+            position: relative;
+        }
+        .legal-close {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 8px;
+            color: var(--text-light);
+        }
+        .legal-content h2 {
+            margin-bottom: 24px;
+            font-size: 1.8rem;
+        }
+        .legal-content h3 {
+            margin-top: 24px;
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+            font-family: var(--font-body);
+            font-weight: 600;
+        }
+        .legal-content p {
+            margin-bottom: 12px;
+            font-size: 0.9rem;
+            line-height: 1.7;
+            color: var(--text-light);
+        }
+
+        /* === COOKIE BANNER === */
+        .cookie-banner {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: var(--white);
+            box-shadow: 0 -4px 32px rgba(0,0,0,0.1);
+            z-index: 9999;
+            padding: 24px;
+        }
+        .cookie-banner.active {
+            display: block;
+        }
+        .cookie-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+        .cookie-text {
+            flex: 1;
+            font-size: 0.9rem;
+            color: var(--text-light);
+            min-width: 300px;
+        }
+        .cookie-actions {
+            display: flex;
+            gap: 12px;
+        }
+        .cookie-actions .btn {
+            padding: 12px 24px;
+            font-size: 0.85rem;
+        }
+
+        /* === SCROLL ANIMATIONS === */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* === WHATSAPP FLOAT === */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            width: 56px;
+            height: 56px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 999;
+            box-shadow: 0 4px 16px rgba(37, 211, 102, 0.4);
+            transition: var(--transition);
+            color: white;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 24px rgba(37, 211, 102, 0.5);
+        }
+
+        /* === MOBILE NAV === */
+        .mobile-nav {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: var(--white);
+            z-index: 9998;
+            padding: 100px 40px 40px;
+            flex-direction: column;
+            gap: 0;
+        }
+        .mobile-nav.active {
+            display: flex;
+        }
+        .mobile-nav a {
+            padding: 20px 0;
+            font-size: 1.4rem;
+            font-family: var(--font-heading);
+            font-weight: 600;
+            border-bottom: 1px solid var(--border);
+            display: block;
+            color: var(--text);
+        }
+        .mobile-nav .btn {
+            margin-top: 24px;
+            text-align: center;
+            justify-content: center;
+        }
+
+        /* === RESPONSIVE === */
+        @media (max-width: 1024px) {
+            .header-nav { display: none; }
+            .header-cta { display: none; }
+            .mobile-toggle { display: block; }
+
+            .hero {
+                grid-template-columns: 1fr;
+                min-height: auto;
+            }
+            .hero::before { display: none; }
+            .hero-content {
+                padding: 60px 24px 40px;
+                max-width: 100%;
+                margin: 0;
+            }
+            .hero-visual {
+                padding: 0 24px 60px;
+            }
+            .hero-image-stack {
+                height: 360px;
+            }
+            .hero-badge {
+                width: 80px;
+                height: 80px;
+                left: 0;
+            }
+            .hero-badge .badge-number { font-size: 1.6rem; }
+            .hero-img-main { height: 300px; }
+            .hero-img-secondary { height: 200px; width: 50%; }
+
+            .problem-grid,
+            .story-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 48px;
+            }
+            .problem-visual { order: -1; }
+            .problem-visual::after { display: none; }
+
+            .process-timeline {
+                grid-template-columns: 1fr 1fr;
+                gap: 40px;
+            }
+            .process-timeline::before { display: none; }
+
+            .gallery-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .gallery-item:first-child {
+                grid-row: auto;
+                min-height: 280px;
+            }
+
+            .counter-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 24px;
+            }
+
+            .footer-top {
+                grid-template-columns: 1fr 1fr;
+                gap: 32px;
+            }
+
+            .quiz-options {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .section-padding { padding: 72px 0; }
+
+            .trust-bar-inner {
+                justify-content: flex-start;
+                gap: 24px;
+            }
+            .trust-bar-divider { display: none; }
+
+            .hero-trust { gap: 16px; }
+
+            .process-timeline {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-form-wrap {
+                padding: 32px 24px;
+            }
+
+            .footer-top {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                gap: 16px;
+                text-align: center;
+            }
+
+            .gallery-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 16px;
+            }
+
+            .cta-band-actions {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- === HEADER === -->
+<header class="header" id="header">
+    <div class="header-inner">
+        <a href="#hero" class="header-logo">
+            <img src="https://www.joeken-kuechen.de/wp-content/uploads/2023/12/Joeken_Logo_FOOTER.png" alt="Joeken Küchen Logo" width="120" height="80">
+        </a>
+        <nav class="header-nav">
+            <a href="#kuechenstile">Küchen</a>
+            <a href="#prozess">Ablauf</a>
+            <a href="#generationen">Über uns</a>
+            <a href="#ausstellung">Ausstellung</a>
+            <a href="#kontakt">Kontakt</a>
+        </nav>
+        <a href="#kontakt" class="btn btn-primary header-cta">Beratungstermin</a>
+        <button class="mobile-toggle" onclick="toggleMobileNav()" aria-label="Menü öffnen">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav" id="mobileNav">
+    <a href="#kuechenstile" onclick="toggleMobileNav()">Küchen</a>
+    <a href="#prozess" onclick="toggleMobileNav()">Ablauf</a>
+    <a href="#generationen" onclick="toggleMobileNav()">Über uns</a>
+    <a href="#ausstellung" onclick="toggleMobileNav()">Ausstellung</a>
+    <a href="#kontakt" onclick="toggleMobileNav()">Kontakt</a>
+    <a href="tel:0242169385-0" onclick="toggleMobileNav()">02421 69385-0</a>
+    <a href="#kontakt" class="btn btn-primary" onclick="toggleMobileNav()">Beratungstermin sichern</a>
+</div>
+
+<!-- === HERO === -->
+<section class="hero" id="hero">
+    <div class="hero-content container">
+        <div class="eyebrow">Küchenstudio Düren — seit 1924</div>
+        <h1 class="hero-title">Deine Traumküche <br>verdient mehr als <br>einen <span class="accent">Katalog.</span></h1>
+        <p class="hero-sub">Vier Generationen Handwerk, eigene Schreiner und die ehrlichste Beratung in der Region. Komm vorbei — und lass dich überraschen, was alles möglich ist.</p>
+        <div class="hero-ctas">
+            <a href="#kontakt" class="btn btn-primary"><i data-lucide="calendar" style="width:18px;height:18px"></i> Beratungstermin sichern</a>
+            <a href="#quiz" class="btn btn-outline"><i data-lucide="compass" style="width:18px;height:18px"></i> Welcher Küchentyp bist du?</a>
+        </div>
+        <div class="hero-trust">
+            <div class="trust-item"><i data-lucide="award"></i> 100 Jahre Erfahrung</div>
+            <div class="trust-item"><i data-lucide="star"></i> Top-Bewertungen</div>
+            <div class="trust-item"><i data-lucide="shield-check"></i> Made in Germany</div>
+        </div>
+    </div>
+    <div class="hero-visual">
+        <div class="hero-image-stack">
+            <img class="hero-img-main" src="https://www.joeken-kuechen.de/wp-content/uploads/2026/03/haecker_2961_wk06_fk02_ab_25255348_mil_q_2880x1400-1440x700.jpg" alt="Moderne Häcker Küche mit Kücheninsel und natürlicher Holzoptik" loading="eager">
+            <img class="hero-img-secondary" src="https://www.joeken-kuechen.de/wp-content/uploads/2024/05/JOEKEN_KUECHEN_Systhema_Ausstellung-3-min-625x625.jpg" alt="Ausstellungsküche im Joeken Küchenstudio Düren" loading="eager">
+            <div class="hero-badge">
+                <span class="badge-number">100</span>
+                <span class="badge-text">Jahre</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- === TRUST BAR === -->
+<div class="trust-bar">
+    <div class="trust-bar-inner">
+        <div class="trust-bar-item"><i data-lucide="users" style="width:20px;height:20px"></i> Familienbetrieb in 4. Generation</div>
+        <div class="trust-bar-divider"></div>
+        <div class="trust-bar-item"><i data-lucide="hammer" style="width:20px;height:20px"></i> Eigene Schreiner im Team</div>
+        <div class="trust-bar-divider"></div>
+        <div class="trust-bar-item"><i data-lucide="layout-grid" style="width:20px;height:20px"></i> 13 Ausstellungsküchen</div>
+        <div class="trust-bar-divider"></div>
+        <div class="trust-bar-item"><i data-lucide="map-pin" style="width:20px;height:20px"></i> Region Düren & Umgebung</div>
+    </div>
+</div>
+
+<!-- === PROBLEM / IDENTIFICATION === -->
+<section class="problem-section section-padding" id="kuechenstile">
+    <div class="container">
+        <div class="problem-grid">
+            <div class="problem-visual reveal">
+                <img src="https://www.joeken-kuechen.de/wp-content/uploads/2026/03/av_7010_gl_beton_grau_av_1000_gl_greige_av_6000_ncs_2880x1400-1440x700.jpg" alt="Moderne Küche mit grauen Fronten und offenem Wohnkonzept" loading="lazy">
+            </div>
+            <div class="problem-content reveal">
+                <div class="eyebrow">Dein Zuhause, deine Küche</div>
+                <h2>Du weisst genau: Deine Küche kann mehr.</h2>
+                <p style="color:var(--text-light); margin-bottom: 24px;">Ob Neubau oder Renovierung — irgendwann kommt der Moment, wo Pinterest-Boards nicht mehr reichen. Du brauchst jemanden, der zuhört, mitdenkt und liefert.</p>
+                <ul class="problem-list">
+                    <li><i data-lucide="check-circle" style="width:20px;height:20px"></i> <div><strong>Persönliche Beratung</strong> statt Massenabfertigung — wir nehmen uns Zeit für deinen Grundriss, dein Budget und deine Wünsche.</div></li>
+                    <li><i data-lucide="check-circle" style="width:20px;height:20px"></i> <div><strong>Eigene Schreiner</strong> im Haus — kein Subunternehmer-Roulette, sondern unser Team baut deine Küche ein.</div></li>
+                    <li><i data-lucide="check-circle" style="width:20px;height:20px"></i> <div><strong>100 Jahre Erfahrung</strong> — wir wissen, welche Entscheidungen du in 10 Jahren noch gut findest.</div></li>
+                    <li><i data-lucide="check-circle" style="width:20px;height:20px"></i> <div><strong>Nach dem Einbau nicht weg</strong> — wir stehen dir auch Jahre später noch zur Seite.</div></li>
+                </ul>
+                <a href="#quiz" class="btn btn-ghost">Finde heraus, welche Küche zu dir passt <i data-lucide="arrow-right" style="width:16px;height:16px"></i></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- === SIGNATURE FEATURE: KÜCHEN-QUIZ === -->
+<section class="quiz-section section-padding" id="quiz">
+    <div class="container">
+        <div class="quiz-header reveal">
+            <div class="eyebrow">Interaktiver Küchenguide</div>
+            <h2>Welcher Küchentyp bist du?</h2>
+            <p class="subline" style="margin: 0 auto;">Vier kurze Fragen — und wir zeigen dir, welcher Küchenstil am besten zu deinem Leben passt.</p>
+        </div>
+        <div class="quiz-container reveal" id="quizContainer">
+            <div class="quiz-progress" id="quizProgress">
+                <div class="quiz-progress-step active"></div>
+                <div class="quiz-progress-step"></div>
+                <div class="quiz-progress-step"></div>
+                <div class="quiz-progress-step"></div>
+            </div>
+
+            <!-- Question 1 -->
+            <div class="quiz-question active" data-step="1">
+                <h3>Was ist dir in der Küche am wichtigsten?</h3>
+                <p class="quiz-sub">Wähl die Antwort, die am ehesten passt.</p>
+                <div class="quiz-options">
+                    <div class="quiz-option" data-value="modern" onclick="selectOption(this)">
+                        <div class="quiz-option-icon">🔲</div>
+                        <div class="quiz-option-title">Klare Linien</div>
+                        <div class="quiz-option-desc">Reduziert, aufgeräumt, puristisch</div>
+                    </div>
+                    <div class="quiz-option" data-value="landhaus" onclick="selectOption(this)">
+                        <div class="quiz-option-icon">🏡</div>
+                        <div class="quiz-option-title">Gemütlichkeit</div>
+                        <div class="quiz-option-desc">Warm, einladend, zum Wohlfühlen</div>
+                    </div>
+                    <div class="quiz-option" data-value="klassisch" onclick="selectOption(this)">
+                        <div class="quiz-option-icon">⚖️</div>
+                        <div class="quiz-option-title">Zeitlose Eleganz</div>
+                        <div class="quiz-option-desc">Funktional, elegant, langlebig</div>
+                    </div>
+                    <div class="quiz-option" data-value="design" onclick="selectOption(this)">
+                        <div class="quiz-option-icon">✨</div>
+                        <div class="quiz-option-title">Der Wow-Effekt</div>
+                        <div class="quiz-option-desc">Besondere Materialien, einzigartig</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 2 -->
+            <div class="quiz-question" data-step="2">
+                <h3>Wie kochst du am liebsten?</h3>
+                <p class="quiz-sub">Dein Kochstil bestimmt die optimale Planung.</p>
+                <div class="quiz-options">
+                    <div class="quiz-option" data-value="family" onclick="selectOption(this)">
+                        <div class="quiz-option-icon">👨‍👩‍👧‍👦</div>
+                        <div class="quiz-option-title">Familienküche</div>
+                        <div class="quiz-option-desc">Alle helfen mit, viel Platz nötig</div>
+                    </div>
+                    <div class="quiz-option" data-value="social" onclick="selectOption(this)">
+                        <div class="quiz-option-icon">🥂</div>
+                        <div class="quiz-option-title">Koch-Events</div>
+                        <div class="quiz-option-desc">Freunde einladen, zusammen kochen</div>
+                    </div>
+                    <div class="quiz-option" data-value="quick" onclick="selectOption(this)">
+                        <div class="quiz-option-icon">⚡</div>
+                        <div class="quiz-option-title">Schnell & praktisch</div>
+                        <div class="quiz-option-desc">Effizient, gut organisiert, zeitsparend</div>
+                    </div>
+                    <div class="quiz-option" data-value="gourmet" onclick="selectOption(this)">
+                        <div class="quiz-option-icon">👨‍🍳</div>
+                        <div class="quiz-option-title">Hobby-Gourmet</div>
+                        <div class="quiz-option-desc">Kochen ist Leidenschaft, Technik zählt</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 3 -->
+            <div class="quiz-question" data-step="3">
+                <h3>Wie gross ist dein Küchenraum?</h3>
+                <p class="quiz-sub">Keine Sorge — auch kleine Räume werden gross geplant.</p>
+                <div class="quiz-options">
+                    <div class="quiz-option" data-value="small" onclick="selectOption(this)">
+                        <div class="quiz-option-icon">📐</div>
+                        <div class="quiz-option-title">Kompakt</div>
+                        <div class="quiz-option-desc">Unter 10 m² — jeder Zentimeter zählt</div>
+                    </div>
+                    <div class="quiz-option" data-value="medium" onclick="selectOption(this)">
+                        <div class="quiz-option-icon">📏</div>
+                        <div class="quiz-option-title">Mittelgross</div>
+                        <div class="quiz-option-desc">10 – 18 m² — solide Grundfläche</div>
+                    </div>
+                    <div class="quiz-option" data-value="large" onclick="selectOption(this)">
+                        <div class="quiz-option-icon">🏠</div>
+                        <div class="quiz-option-title">Grosszügig</div>
+                        <div class="quiz-option-desc">Über 18 m² — Platz für eine Insel</div>
+                    </div>
+                    <div class="quiz-option" data-value="open" onclick="selectOption(this)">
+                        <div class="quiz-option-icon">🔓</div>
+                        <div class="quiz-option-title">Offener Wohnbereich</div>
+                        <div class="quiz-option-desc">Küche + Wohnen in einem Raum</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 4 -->
+            <div class="quiz-question" data-step="4">
+                <h3>Was ist dein Projekt?</h3>
+                <p class="quiz-sub">Damit wir direkt wissen, wo du stehst.</p>
+                <div class="quiz-options">
+                    <div class="quiz-option" data-value="neubau" onclick="selectOption(this)">
+                        <div class="quiz-option-icon">🏗️</div>
+                        <div class="quiz-option-title">Neubau</div>
+                        <div class="quiz-option-desc">Alles von Grund auf planen</div>
+                    </div>
+                    <div class="quiz-option" data-value="komplett" onclick="selectOption(this)">
+                        <div class="quiz-option-icon">🔄</div>
+                        <div class="quiz-option-title">Komplettrenovierung</div>
+                        <div class="quiz-option-desc">Alte Küche raus, neue rein</div>
+                    </div>
+                    <div class="quiz-option" data-value="teilsanierung" onclick="selectOption(this)">
+                        <div class="quiz-option-icon">🔧</div>
+                        <div class="quiz-option-title">Teilsanierung</div>
+                        <div class="quiz-option-desc">Fronten, Platte oder Geräte tauschen</div>
+                    </div>
+                    <div class="quiz-option" data-value="inspiration" onclick="selectOption(this)">
+                        <div class="quiz-option-icon">💡</div>
+                        <div class="quiz-option-title">Erstmal schauen</div>
+                        <div class="quiz-option-desc">Inspirieren lassen, Ideen sammeln</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quiz Result -->
+            <div class="quiz-result" id="quizResult">
+                <div class="quiz-result-icon">🎯</div>
+                <h3 id="resultTitle">Dein Küchenprofil steht!</h3>
+                <p id="resultText">Auf Basis deiner Antworten haben wir schon eine gute Idee, welche Richtung zu dir passt. Im persönlichen Gespräch vertiefen wir das — und du erlebst deine zukünftige Küche in 3D.</p>
+                <a href="#kontakt" class="btn btn-primary"><i data-lucide="calendar" style="width:18px;height:18px"></i> Jetzt Beratungstermin sichern</a>
+            </div>
+
+            <div class="quiz-nav" id="quizNav">
+                <button class="btn btn-outline" id="quizPrev" onclick="prevQuestion()" style="visibility:hidden">Zurück</button>
+                <button class="btn btn-primary" id="quizNext" onclick="nextQuestion()" style="display:none">Weiter</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- === PROZESS === -->
+<section class="process-section section-padding" id="prozess">
+    <div class="container">
+        <div class="process-header reveal">
+            <div class="eyebrow">Von der Idee zur Traumküche</div>
+            <h2>Vier Schritte. Ein Versprechen.</h2>
+            <p class="subline" style="margin: 0 auto;">Alles aus einer Hand — von der ersten Idee bis zum letzten Handgriff. So läuft dein Küchenprojekt bei uns.</p>
+        </div>
+        <div class="process-timeline">
+            <div class="process-step reveal">
+                <div class="process-step-number"><i data-lucide="message-circle" style="width:28px;height:28px"></i></div>
+                <h3>Beratung</h3>
+                <p>Du erzählst — wir hören zu. Im Studio oder bei dir zuhause. Ohne Verkaufsdruck, mit echtem Interesse an deinem Projekt.</p>
+            </div>
+            <div class="process-step reveal">
+                <div class="process-step-number"><i data-lucide="ruler" style="width:28px;height:28px"></i></div>
+                <h3>Aufmass & Planung</h3>
+                <p>Wir messen jeden Millimeter. Dann entsteht deine Küche am Bildschirm — in realistischer 3D-Ansicht.</p>
+            </div>
+            <div class="process-step reveal">
+                <div class="process-step-number"><i data-lucide="wrench" style="width:28px;height:28px"></i></div>
+                <h3>Montage</h3>
+                <p>Unsere eigenen Schreiner bauen ein. Kein Fremdpersonal, keine Überraschungen. Sauber, pünktlich, passgenau.</p>
+            </div>
+            <div class="process-step reveal">
+                <div class="process-step-number"><i data-lucide="heart-handshake" style="width:28px;height:28px"></i></div>
+                <h3>Langzeit-Service</h3>
+                <p>Nach dem Einbau sind wir nicht weg. Auch in 5 oder 10 Jahren stehen wir dir bei allem rund um deine Küche zur Seite.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- === GENERATIONEN STORY === -->
+<section class="story-section section-padding" id="generationen">
+    <div class="container">
+        <div class="story-grid">
+            <div class="story-content reveal">
+                <div class="eyebrow">Vier Generationen, eine Leidenschaft</div>
+                <h2>Vom Handwerksbetrieb 1924 zum modernsten Studio der Region.</h2>
+                <p>Was Heinrich Joeken 1924 begann, führt Sandra Hinzen heute in vierter Generation weiter. Der Anspruch ist derselbe geblieben: Jede Küche so bauen, als wäre es die eigene.</p>
+                <p>Im Team arbeiten erfahrene Küchenberater und eigene Schreiner Hand in Hand. Das Ergebnis: eine der schönsten Küchenpräsentationen in der gesamten Region Düren — und Kunden, die nach 7 Jahren wiederkommen.</p>
+                <div class="story-signature">— Sandra Hinzen, Inhaberin & Geschäftsführerin</div>
+            </div>
+            <div class="generation-timeline reveal">
+                <div class="gen-item">
+                    <div class="gen-year">1924</div>
+                    <div class="gen-name">Heinrich Joeken</div>
+                    <div class="gen-desc">Gründung des Unternehmens. Der Grundstein für ein Familienversprechen, das bis heute hält.</div>
+                </div>
+                <div class="gen-item">
+                    <div class="gen-year">1950er</div>
+                    <div class="gen-name">Zweite Generation</div>
+                    <div class="gen-desc">Ausbau zum Fachhandel. Erste Elektrogeräte, wachsendes Vertrauen in der Region.</div>
+                </div>
+                <div class="gen-item">
+                    <div class="gen-year">1980er</div>
+                    <div class="gen-name">Dritte Generation</div>
+                    <div class="gen-desc">Spezialisierung auf Küchen. Das Küchenstudio in Düren-Mariaweiler wird zur Anlaufstelle.</div>
+                </div>
+                <div class="gen-item current">
+                    <div class="gen-year">Heute</div>
+                    <div class="gen-name">Sandra Hinzen — 4. Generation</div>
+                    <div class="gen-desc">Modernes Studio, junges Team, eigene Schreiner. 100 Jahre Erfahrung treffen auf zeitgemässe Küchenplanung.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- === COUNTER === -->
+<section class="counter-section">
+    <div class="container">
+        <div class="counter-grid">
+            <div class="counter-item reveal">
+                <div class="counter-number" data-target="100">0</div>
+                <div class="counter-label">Jahre Erfahrung</div>
+            </div>
+            <div class="counter-item reveal">
+                <div class="counter-number" data-target="4">0</div>
+                <div class="counter-label">Generationen</div>
+            </div>
+            <div class="counter-item reveal">
+                <div class="counter-number" data-target="13">0</div>
+                <div class="counter-label">Ausstellungsküchen</div>
+            </div>
+            <div class="counter-item reveal">
+                <div class="counter-number" data-target="3">0</div>
+                <div class="counter-label">Eigene Schreiner</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- === AUSSTELLUNG / GALLERY === -->
+<section class="gallery-section section-padding" id="ausstellung">
+    <div class="container">
+        <div class="gallery-header reveal">
+            <div class="gallery-header-text">
+                <div class="eyebrow">Unser Küchenstudio</div>
+                <h2>Küchen muss man live erleben.</h2>
+            </div>
+            <a href="#kontakt" class="btn btn-outline">Besuch planen</a>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item reveal">
+                <img src="https://www.joeken-kuechen.de/wp-content/uploads/2026/03/av_6023_gl_eiche_schwarz_av_7070_bronze_820x850-625x625.jpg" alt="Luxuriöse schwarze Inselküche mit goldfarbenen Wandelementen" loading="lazy">
+                <div class="gallery-item-overlay"><strong>Premium-Design</strong><br>Materialien erleben, Haptik spüren</div>
+            </div>
+            <div class="gallery-item reveal">
+                <img src="https://www.joeken-kuechen.de/wp-content/uploads/2024/05/JOEKEN_KUECHEN_Systhema_Ausstellung-2-min-625x625.jpg" alt="Ausstellung im Küchenstudio Joeken Küchen" loading="lazy">
+                <div class="gallery-item-overlay"><strong>Grosse Ausstellung</strong><br>13 Küchen auf einer Fläche</div>
+            </div>
+            <div class="gallery-item reveal">
+                <img src="https://www.joeken-kuechen.de/wp-content/uploads/2024/05/JOEKEN_KUECHEN_Systhema_Ausstellung-6-min-625x625.jpg" alt="Weisse Ausstellungsküche bei Joeken Küchen" loading="lazy">
+                <div class="gallery-item-overlay"><strong>Klassisch & Modern</strong><br>Für jeden Geschmack das Richtige</div>
+            </div>
+            <div class="gallery-item reveal">
+                <img src="https://www.joeken-kuechen.de/wp-content/uploads/2026/03/haecker_2962_wk07_fk_04_ab_25255358_detail_1_820x850-625x625.jpg" alt="Küchennische mit natürlichen Materialien und Kaffeevollautomat" loading="lazy">
+                <div class="gallery-item-overlay"><strong>Details zählen</strong><br>Vom Material bis zur Technik</div>
+            </div>
+            <div class="gallery-item reveal">
+                <img src="https://www.joeken-kuechen.de/wp-content/uploads/2024/05/JOEKEN_KUECHEN_Systhema_Ausstellung-5-min-625x625.jpg" alt="Weisse Küche mit integriertem Esstisch im Holzdekor" loading="lazy">
+                <div class="gallery-item-overlay"><strong>Wohnküchen</strong><br>Kochen und Leben verbinden</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- === MARKEN === -->
+<div class="brands-band">
+    <div class="brands-inner">
+        <span class="brand-name">Häcker</span>
+        <span class="brand-name">nobilia</span>
+        <span class="brand-name">Bosch</span>
+        <span class="brand-name">Siemens</span>
+        <span class="brand-name">Neff</span>
+    </div>
+</div>
+
+<!-- === TESTIMONIALS === -->
+<section class="testimonial-section section-padding">
+    <div class="container">
+        <div class="testimonial-header reveal">
+            <div class="eyebrow">Das sagen unsere Kunden</div>
+            <h2>Vertrauen, das man hört.</h2>
+        </div>
+        <div class="testimonial-card reveal" id="testimonialCard">
+            <div class="testimonial-quote-mark">"</div>
+            <div class="testimonial-stars">
+                <i data-lucide="star" fill="#F59E0B" stroke="none"></i>
+                <i data-lucide="star" fill="#F59E0B" stroke="none"></i>
+                <i data-lucide="star" fill="#F59E0B" stroke="none"></i>
+                <i data-lucide="star" fill="#F59E0B" stroke="none"></i>
+                <i data-lucide="star" fill="#F59E0B" stroke="none"></i>
+            </div>
+            <div class="testimonial-text" id="testimonialText">Sehr kompetente Beratung und Planung, mit viel Aufwand wurde die Küche zusammengestellt. Wir sind super zufrieden mit dem ganzen Service.</div>
+            <div class="testimonial-author" id="testimonialAuthor">Zufriedener Kunde</div>
+            <div class="testimonial-source" id="testimonialSource">via Küchenfinder</div>
+            <div class="testimonial-nav">
+                <button class="testimonial-dot active" onclick="showTestimonial(0)"></button>
+                <button class="testimonial-dot" onclick="showTestimonial(1)"></button>
+                <button class="testimonial-dot" onclick="showTestimonial(2)"></button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- === CTA BAND === -->
+<section class="cta-band">
+    <div class="container reveal">
+        <div class="eyebrow">Der nächste Schritt</div>
+        <h2>Deine neue Küche beginnt mit einem Gespräch.</h2>
+        <p>Kein Verkaufsdruck. Keine Verpflichtung. Einfach ein ehrliches Gespräch über das, was du dir vorstellst.</p>
+        <div class="cta-band-actions">
+            <a href="#kontakt" class="btn btn-primary"><i data-lucide="calendar" style="width:18px;height:18px"></i> Beratungstermin sichern</a>
+            <a href="tel:0242169385-0" class="btn btn-outline"><i data-lucide="phone" style="width:18px;height:18px"></i> 02421 69385-0</a>
+        </div>
+    </div>
+</section>
+
+<!-- === CONTACT === -->
+<section class="contact-section section-padding" id="kontakt">
+    <div class="container">
+        <div class="contact-grid">
+            <div class="contact-info reveal">
+                <div class="eyebrow">Kontakt</div>
+                <h2>Lass uns über deine Küche reden.</h2>
+                <p class="subline">Ruf einfach an, schreib uns oder komm vorbei. Wir freuen uns auf dein Projekt — ob gross oder klein.</p>
+                <ul class="contact-details">
+                    <li>
+                        <i data-lucide="map-pin" style="width:20px;height:20px"></i>
+                        <div>
+                            <div class="detail-label">Adresse</div>
+                            <div class="detail-value">Krokusstrasse 6, 52353 Düren-Mariaweiler</div>
+                        </div>
+                    </li>
+                    <li>
+                        <i data-lucide="phone" style="width:20px;height:20px"></i>
+                        <div>
+                            <div class="detail-label">Telefon</div>
+                            <div class="detail-value"><a href="tel:024216938500">02421 69385-0</a></div>
+                        </div>
+                    </li>
+                    <li>
+                        <i data-lucide="mail" style="width:20px;height:20px"></i>
+                        <div>
+                            <div class="detail-label">E-Mail</div>
+                            <div class="detail-value"><a href="mailto:info@joeken-kuechen.de">info@joeken-kuechen.de</a></div>
+                        </div>
+                    </li>
+                    <li>
+                        <i data-lucide="clock" style="width:20px;height:20px"></i>
+                        <div>
+                            <div class="detail-label">Öffnungszeiten</div>
+                            <div class="detail-value">Mo – Fr: 10:00 – 18:00 Uhr<br>Samstag: nach Vereinbarung</div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <div class="contact-form-wrap reveal">
+                <h3>Beratungstermin anfragen</h3>
+                <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+                    <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY">
+                    <input type="hidden" name="subject" value="Neue Anfrage von Joeken Küchen Website">
+                    <input type="hidden" name="from_name" value="Joeken Küchen Website">
+                    <input type="checkbox" name="botcheck" style="display:none">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required placeholder="Vor- und Nachname">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Telefon</label>
+                            <input type="tel" id="phone" name="phone" placeholder="Für Rückruf">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-Mail</label>
+                        <input type="email" id="email" name="email" required placeholder="deine@email.de">
+                    </div>
+                    <div class="form-group">
+                        <label for="projekt">Was planst du?</label>
+                        <select id="projekt" name="projekt">
+                            <option value="">Bitte wählen...</option>
+                            <option value="Neue Küche (Neubau)">Neue Küche (Neubau)</option>
+                            <option value="Küche renovieren">Küche renovieren</option>
+                            <option value="Teilsanierung">Teilsanierung (Geräte, Fronten, etc.)</option>
+                            <option value="Beratungstermin allgemein">Erstmal beraten lassen</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Nachricht (optional)</label>
+                        <textarea id="message" name="message" placeholder="Erzähl uns kurz von deinem Projekt..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary form-submit">Anfrage absenden <i data-lucide="send" style="width:16px;height:16px"></i></button>
+                </form>
+                <div class="form-success" id="formSuccess">
+                    <i data-lucide="check-circle-2" style="width:56px;height:56px"></i>
+                    <h3>Anfrage erhalten!</h3>
+                    <p style="color:var(--text-light)">Wir melden uns innerhalb von 24 Stunden bei dir. Bis bald!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- === FOOTER === -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <img src="https://www.joeken-kuechen.de/wp-content/uploads/2023/12/Joeken_Logo_FOOTER.png" alt="Joeken Küchen Logo" width="160" height="107">
+                <p>Joeken Küchen — Familientradition seit 1924. Dein Küchenstudio in Düren-Mariaweiler für Traumküchen mit persönlicher Beratung, eigenen Schreinern und Herstellern aus Deutschland.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Küchenstudio</h4>
+                <ul>
+                    <li><a href="#ausstellung">Ausstellung</a></li>
+                    <li><a href="#generationen">Über uns</a></li>
+                    <li><a href="#prozess">Ablauf</a></li>
+                    <li><a href="#kontakt">Kontakt</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Küchenstile</h4>
+                <ul>
+                    <li><a href="#kuechenstile">Moderne Küchen</a></li>
+                    <li><a href="#kuechenstile">Klassische Küchen</a></li>
+                    <li><a href="#kuechenstile">Landhausküchen</a></li>
+                    <li><a href="#quiz">Küchentyp-Quiz</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Kontakt</h4>
+                <ul>
+                    <li><a href="tel:024216938500">02421 69385-0</a></li>
+                    <li><a href="mailto:info@joeken-kuechen.de">info@joeken-kuechen.de</a></li>
+                    <li><a>Krokusstr. 6</a></li>
+                    <li><a>52353 Düren</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>&copy; 2026 Joeken Küchen GmbH & Co. KG — Alle Rechte vorbehalten.</span>
+            <div class="footer-legal">
+                <a href="#" onclick="openLegal('impressum'); return false;">Impressum</a>
+                <a href="#" onclick="openLegal('datenschutz'); return false;">Datenschutz</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- === WHATSAPP FLOAT === -->
+<a href="https://wa.me/4924216938500" target="_blank" rel="noopener" class="whatsapp-float" aria-label="WhatsApp Kontakt">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<!-- === IMPRESSUM OVERLAY === -->
+<div class="legal-overlay" id="impressum">
+    <div class="legal-content">
+        <button class="legal-close" onclick="closeLegal('impressum')" aria-label="Schliessen"><i data-lucide="x" style="width:24px;height:24px"></i></button>
+        <h2>Impressum</h2>
+        <h3>Angaben gemäss § 5 TMG</h3>
+        <p>Joeken Küchen GmbH & Co. KG<br>Krokusstrasse 6<br>52353 Düren-Mariaweiler</p>
+        <h3>Kontakt</h3>
+        <p>Telefon: 02421 69385-0<br>E-Mail: info@joeken-kuechen.de</p>
+        <h3>Vertreten durch</h3>
+        <p>Sandra Hinzen (Geschäftsführerin)</p>
+        <h3>Umsatzsteuer-ID</h3>
+        <p>Umsatzsteuer-Identifikationsnummer gemäss § 27a Umsatzsteuergesetz: [wird ergänzt]</p>
+        <h3>Streitschlichtung</h3>
+        <p>Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit: https://ec.europa.eu/consumers/odr/. Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+        <h3>Haftung für Inhalte</h3>
+        <p>Als Diensteanbieter sind wir gemäss § 7 Abs.1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen.</p>
+    </div>
+</div>
+
+<!-- === DATENSCHUTZ OVERLAY === -->
+<div class="legal-overlay" id="datenschutz">
+    <div class="legal-content">
+        <button class="legal-close" onclick="closeLegal('datenschutz')" aria-label="Schliessen"><i data-lucide="x" style="width:24px;height:24px"></i></button>
+        <h2>Datenschutzerklärung</h2>
+        <h3>1. Verantwortlicher</h3>
+        <p>Joeken Küchen GmbH & Co. KG, Krokusstrasse 6, 52353 Düren-Mariaweiler. E-Mail: info@joeken-kuechen.de, Telefon: 02421 69385-0</p>
+        <h3>2. Hosting</h3>
+        <p>Diese Website wird bei einem externen Dienstleister gehostet. Personenbezogene Daten, die auf dieser Website erfasst werden, werden auf den Servern des Hosters gespeichert. Hierbei kann es sich um IP-Adressen, Kontaktanfragen, Meta- und Kommunikationsdaten, Vertragsdaten, Kontaktdaten, Namen, Webseitenzugriffe und sonstige Daten handeln.</p>
+        <h3>3. Kontaktformular</h3>
+        <p>Wenn du uns per Kontaktformular eine Anfrage zukommen lässt, werden deine Angaben aus dem Formular inklusive der Kontaktdaten zwecks Bearbeitung der Anfrage und für den Fall von Anschlussfragen bei uns gespeichert. Für die Formularverarbeitung nutzen wir den Dienst Web3Forms.</p>
+        <h3>4. Google Fonts</h3>
+        <p>Diese Seite nutzt zur einheitlichen Darstellung von Schriftarten sogenannte Google Fonts, die von Google bereitgestellt werden. Die Google Fonts werden über einen CDN-Server geladen. Dabei wird deine IP-Adresse erfasst.</p>
+        <h3>5. Cookies</h3>
+        <p>Diese Website verwendet technisch notwendige Cookies. Tracking-Cookies werden nur mit deiner ausdrücklichen Einwilligung gesetzt. Die Einwilligung kann jederzeit über den Cookie-Banner widerrufen werden.</p>
+        <h3>6. Deine Rechte</h3>
+        <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Bei Beschwerden kannst du dich an die zuständige Aufsichtsbehörde wenden.</p>
+    </div>
+</div>
+
+<!-- === COOKIE BANNER === -->
+<div class="cookie-banner" id="cookieBanner">
+    <div class="cookie-inner">
+        <div class="cookie-text">Diese Website verwendet Cookies, um dir die bestmögliche Erfahrung zu bieten. Tracking findet nur mit deiner Zustimmung statt.</div>
+        <div class="cookie-actions">
+            <button class="btn btn-outline" onclick="acceptCookies(false)" style="padding: 10px 20px; font-size: 0.85rem;">Nur notwendige</button>
+            <button class="btn btn-primary" onclick="acceptCookies(true)" style="padding: 10px 20px; font-size: 0.85rem;">Alle akzeptieren</button>
+        </div>
+    </div>
+</div>
+
+<script>
+    // === INIT ===
+    if (history.scrollRestoration) history.scrollRestoration = 'manual';
+    window.scrollTo(0, 0);
+    lucide.createIcons();
+
+    // === MOBILE NAV ===
+    function toggleMobileNav() {
+        const nav = document.getElementById('mobileNav');
+        nav.classList.toggle('active');
+        document.body.style.overflow = nav.classList.contains('active') ? 'hidden' : '';
+    }
+
+    // === HEADER SCROLL ===
+    let lastScroll = 0;
+    window.addEventListener('scroll', () => {
+        const header = document.getElementById('header');
+        const currentScroll = window.pageYOffset;
+        if (currentScroll > 100) {
+            header.style.background = 'rgba(250, 248, 245, 0.97)';
+            header.style.boxShadow = '0 2px 16px rgba(0,0,0,0.06)';
+        } else {
+            header.style.background = 'rgba(250, 248, 245, 0.92)';
+            header.style.boxShadow = 'none';
+        }
+        lastScroll = currentScroll;
+    });
+
+    // === SCROLL REVEAL ===
+    const observerOptions = { threshold: 0.15, rootMargin: '0px 0px -40px 0px' };
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry, index) => {
+            if (entry.isIntersecting) {
+                setTimeout(() => {
+                    entry.target.classList.add('visible');
+                }, index * 80);
+                observer.unobserve(entry.target);
+            }
+        });
+    }, observerOptions);
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // === COUNTER ANIMATION ===
+    const counterObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                const counters = entry.target.querySelectorAll('.counter-number');
+                counters.forEach(counter => {
+                    const target = +counter.dataset.target;
+                    const duration = 2000;
+                    const step = target / (duration / 16);
+                    let current = 0;
+                    const timer = setInterval(() => {
+                        current += step;
+                        if (current >= target) {
+                            current = target;
+                            clearInterval(timer);
+                        }
+                        counter.textContent = Math.floor(current);
+                    }, 16);
+                });
+                counterObserver.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.5 });
+    document.querySelectorAll('.counter-grid').forEach(el => counterObserver.observe(el));
+
+    // === QUIZ ===
+    let currentStep = 1;
+    const totalSteps = 4;
+    const answers = {};
+
+    function selectOption(el) {
+        const parent = el.closest('.quiz-options');
+        parent.querySelectorAll('.quiz-option').forEach(o => o.classList.remove('selected'));
+        el.classList.add('selected');
+        answers[currentStep] = el.dataset.value;
+        
+        // Auto-advance after short delay
+        setTimeout(() => {
+            if (currentStep < totalSteps) {
+                nextQuestion();
+            } else {
+                showResult();
+            }
+        }, 400);
+    }
+
+    function nextQuestion() {
+        if (!answers[currentStep]) return;
+        currentStep++;
+        updateQuiz();
+    }
+
+    function prevQuestion() {
+        if (currentStep <= 1) return;
+        currentStep--;
+        updateQuiz();
+    }
+
+    function updateQuiz() {
+        document.querySelectorAll('.quiz-question').forEach(q => q.classList.remove('active'));
+        const active = document.querySelector(`.quiz-question[data-step="${currentStep}"]`);
+        if (active) active.classList.add('active');
+
+        document.querySelectorAll('.quiz-progress-step').forEach((s, i) => {
+            s.classList.remove('active', 'completed');
+            if (i + 1 === currentStep) s.classList.add('active');
+            if (i + 1 < currentStep) s.classList.add('completed');
+        });
+
+        document.getElementById('quizPrev').style.visibility = currentStep > 1 ? 'visible' : 'hidden';
+        document.getElementById('quizNext').style.display = answers[currentStep] ? 'inline-flex' : 'none';
+    }
+
+    function showResult() {
+        document.querySelectorAll('.quiz-question').forEach(q => q.classList.remove('active'));
+        document.getElementById('quizResult').classList.add('active');
+        document.getElementById('quizNav').style.display = 'none';
+        document.querySelectorAll('.quiz-progress-step').forEach(s => s.classList.add('completed'));
+        lucide.createIcons();
+    }
+
+    // === TESTIMONIALS ===
+    const testimonials = [
+        {
+            text: "Sehr kompetente Beratung und Planung, mit viel Aufwand wurde die Küche zusammengestellt. Wir sind super zufrieden mit dem ganzen Service.",
+            author: "Zufriedener Kunde",
+            source: "via Küchenfinder"
+        },
+        {
+            text: "Mit dem richtigen Berater klappt es auch mit der neuen Küche. Nur die besten Erfahrungen gemacht — nächstes Jahr darf er die vierte Küche für die Familie planen!",
+            author: "Stammkunde seit Jahren",
+            source: "via Küchenfinder"
+        },
+        {
+            text: "Beim Kauf sehr gute Beratung. Montageteam ebenfalls top. Wir können Küchen Joeken mit gutem Gewissen weiterempfehlen.",
+            author: "Familie B., Eschweiler",
+            source: "via Küchenatlas"
+        }
+    ];
+
+    let currentTestimonial = 0;
+
+    function showTestimonial(index) {
+        currentTestimonial = index;
+        const t = testimonials[index];
+        document.getElementById('testimonialText').textContent = t.text;
+        document.getElementById('testimonialAuthor').textContent = t.author;
+        document.getElementById('testimonialSource').textContent = t.source;
+        document.querySelectorAll('.testimonial-dot').forEach((d, i) => {
+            d.classList.toggle('active', i === index);
+        });
+    }
+
+    // Auto-rotate testimonials
+    setInterval(() => {
+        currentTestimonial = (currentTestimonial + 1) % testimonials.length;
+        showTestimonial(currentTestimonial);
+    }, 6000);
+
+    // === FORM ===
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        // Simulate form submission
+        this.style.display = 'none';
+        document.getElementById('formSuccess').classList.add('active');
+        lucide.createIcons();
+    });
+
+    // === LEGAL ===
+    function openLegal(id) {
+        document.getElementById(id).classList.add('active');
+        document.body.style.overflow = 'hidden';
+    }
+    function closeLegal(id) {
+        document.getElementById(id).classList.remove('active');
+        document.body.style.overflow = '';
+    }
+    document.querySelectorAll('.legal-overlay').forEach(overlay => {
+        overlay.addEventListener('click', (e) => {
+            if (e.target === overlay) {
+                overlay.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+        });
+    });
+
+    // === COOKIES ===
+    function acceptCookies(all) {
+        localStorage.setItem('cookies_accepted', all ? 'all' : 'necessary');
+        document.getElementById('cookieBanner').classList.remove('active');
+        if (all) {
+            // Init tracking here if needed
+        }
+    }
+    if (!localStorage.getItem('cookies_accepted')) {
+        setTimeout(() => {
+            document.getElementById('cookieBanner').classList.add('active');
+        }, 2000);
+    }
+
+    // === SMOOTH SCROLL ===
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                e.preventDefault();
+                const offset = 80;
+                const bodyRect = document.body.getBoundingClientRect().top;
+                const elementRect = target.getBoundingClientRect().top;
+                const elementPosition = elementRect - bodyRect;
+                const offsetPosition = elementPosition - offset;
+                window.scrollTo({ top: offsetPosition, behavior: 'smooth' });
+            }
+        });
+    });
+</script>
+</body>
+</html>
